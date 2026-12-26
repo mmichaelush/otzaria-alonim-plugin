@@ -1,0 +1,579 @@
+{
+  "catalogVersion": 1798322400,
+  "files": {
+    "recent": {
+      "bytes": 1226541,
+      "count": 3579,
+      "path": "recent.json",
+      "sha256": "4624d7af289852b1d0d8bd1380e1434ac983f852b3e48be984703465db40772d"
+    },
+    "series": {
+      "bytes": 1205337,
+      "count": 3987,
+      "path": "series.json",
+      "sha256": "72586bdfc854dfd719fdaa42635fae891dd079a0a28d25e68e4a7f0ce3c098ce"
+    },
+    "weeks": {
+      "bytes": 27337,
+      "path": "weeks.json",
+      "sha256": "a7cbcffa7010beeda7c3d87900749250409161526a7102abea8c258014d83814"
+    },
+    "weeksArchive": {
+      "bytes": 442565,
+      "count": 2599,
+      "path": "weeks-archive.json",
+      "sha256": "22881e3e62bcbd50efcf9b2b658fdc2c23f371a5fcfe5cf9e8f047273bf69b6a"
+    }
+  },
+  "generatedAt": "2026-12-26T22:00:00Z",
+  "minPluginVersion": "0.1.0",
+  "schema": 1,
+  "shards": [
+    {
+      "addedMax": "2026-07-01T19:15:00Z",
+      "bytes": 2198,
+      "count": 7,
+      "id": "5750",
+      "path": "issues/5750.json",
+      "sha256": "7d801b9f992d5364e8b668c6ab3e8795fd71690c2be996c88539059e1063cf13"
+    },
+    {
+      "addedMax": "2026-07-01T19:15:01Z",
+      "bytes": 2929,
+      "count": 9,
+      "from": "1991-03-02",
+      "id": "5751",
+      "path": "issues/5751.json",
+      "sha256": "1c3fb1475faaa75cd90aef39abf4ceb125c6de75ca5f875e2d7e727e0036a64c",
+      "to": "1991-03-02"
+    },
+    {
+      "addedMax": "2026-07-01T19:14:51Z",
+      "bytes": 3193,
+      "count": 10,
+      "from": "1992-02-29",
+      "id": "5752",
+      "path": "issues/5752.json",
+      "sha256": "c605621b5810a48aa00dd7caa1fd7c3931b9ae6fff584a8dad08893543e7f060",
+      "to": "1992-02-29"
+    },
+    {
+      "addedMax": "2026-07-01T19:14:53Z",
+      "bytes": 2880,
+      "count": 9,
+      "from": "1993-03-20",
+      "id": "5753",
+      "path": "issues/5753.json",
+      "sha256": "db70c7af9d71b9ceb8598a7ed50271cd326d870a4cb97c081b47bb7522be20a2",
+      "to": "1993-03-20"
+    },
+    {
+      "addedMax": "2026-07-01T19:15:03Z",
+      "bytes": 11856,
+      "count": 43,
+      "from": "1993-10-23",
+      "id": "5754",
+      "path": "issues/5754.json",
+      "sha256": "dfc492506b7692a4a000a9f237a83cf94a357fc95a735db708da12bc3f76b2dd",
+      "to": "1994-09-03"
+    },
+    {
+      "addedMax": "2026-07-01T19:15:11Z",
+      "bytes": 14330,
+      "count": 52,
+      "from": "1994-09-10",
+      "id": "5755",
+      "path": "issues/5755.json",
+      "sha256": "eb0b968b694a6498464a5b8d6b2b50ed995d54d60af936441176950c1c3ff56b",
+      "to": "1995-09-23"
+    },
+    {
+      "addedMax": "2026-07-01T19:15:07Z",
+      "bytes": 7274,
+      "count": 25,
+      "from": "1995-09-30",
+      "id": "5756",
+      "path": "issues/5756.json",
+      "sha256": "1f99e356df67d2408823becc335a4c482df8538b93a18b2ec383336390626327",
+      "to": "1996-04-13"
+    },
+    {
+      "addedMax": "2026-07-01T19:15:09Z",
+      "bytes": 13393,
+      "count": 47,
+      "from": "1996-09-21",
+      "id": "5757",
+      "path": "issues/5757.json",
+      "sha256": "f2126d973c7ae69ee912a38ab903dce1b04e08c5be0b42fefd1ea03185028db4",
+      "to": "1997-09-27"
+    },
+    {
+      "addedMax": "2026-12-23T10:22:23Z",
+      "bytes": 4906,
+      "count": 15,
+      "from": "1998-01-03",
+      "id": "5758",
+      "path": "issues/5758.json",
+      "sha256": "6931682e2a3f3c123248a34f4568ac03994e3f1ca9a4e830d9dffdc0def1d564",
+      "to": "1998-06-20"
+    },
+    {
+      "addedMax": "2026-11-26T13:24:41Z",
+      "bytes": 4622,
+      "count": 14,
+      "from": "1998-12-05",
+      "id": "5759",
+      "path": "issues/5759.json",
+      "sha256": "bfeeec4001ad4c6f6deb474f27af81e2676258878b7e9602a1a80b5211296269",
+      "to": "1999-07-22"
+    },
+    {
+      "addedMax": "2026-12-24T13:01:14Z",
+      "bytes": 4497,
+      "count": 16,
+      "from": "1999-09-18",
+      "id": "5760",
+      "path": "issues/5760.json",
+      "sha256": "b45e4f4045011dbcbd459a5e24df87ae34f4c209a6d3f5f67252ee1365f38a0f",
+      "to": "1999-12-25"
+    },
+    {
+      "addedMax": "2026-08-27T17:46:51Z",
+      "bytes": 6043,
+      "count": 19,
+      "from": "2000-12-16",
+      "id": "5761",
+      "path": "issues/5761.json",
+      "sha256": "0f6b1c66ed2c04cd9ff8cf0c87b6847031b88dfbf15faff7f83f21da56df62e0",
+      "to": "2001-09-08"
+    },
+    {
+      "addedMax": "2026-02-11T19:21:05Z",
+      "bytes": 13487,
+      "count": 47,
+      "from": "2001-09-18",
+      "id": "5762",
+      "path": "issues/5762.json",
+      "sha256": "6e2700a4e6a11cab0769e21ed0f8dd436f7fb72f27dcc4569c8502ba396b5944",
+      "to": "2002-08-31"
+    },
+    {
+      "addedMax": "2026-03-11T15:21:27Z",
+      "bytes": 4112,
+      "count": 12,
+      "from": "2003-01-04",
+      "id": "5763",
+      "path": "issues/5763.json",
+      "sha256": "d81e59baa79c400f36f491f1d39afd39c78cad51ef022daf9fecbf635c071cec",
+      "to": "2003-09-13"
+    },
+    {
+      "addedMax": "2026-07-01T21:55:39Z",
+      "bytes": 3694,
+      "count": 11,
+      "from": "2003-11-01",
+      "id": "5764",
+      "path": "issues/5764.json",
+      "sha256": "f7bbf9f074f6f2467591a1ff9150147d4f7b8a28dab81d4340c095a4cd717ad7",
+      "to": "2004-06-12"
+    },
+    {
+      "addedMax": "2026-07-16T07:26:00Z",
+      "bytes": 2289,
+      "count": 7,
+      "from": "2005-07-02",
+      "id": "5765",
+      "path": "issues/5765.json",
+      "sha256": "2ac7c46eb712a216e232f6be3b1f0dbdee7f66175028c498e340f4ff50c37fb5",
+      "to": "2005-08-13"
+    },
+    {
+      "addedMax": "2026-12-24T18:09:45Z",
+      "bytes": 7997,
+      "count": 28,
+      "from": "2006-01-07",
+      "id": "5766",
+      "path": "issues/5766.json",
+      "sha256": "3081046115feb64b4c61f6ad972fce2643861a47ccdf8d811a27fee1b8c3d756",
+      "to": "2006-09-16"
+    },
+    {
+      "addedMax": "2026-11-18T21:05:37Z",
+      "bytes": 3801,
+      "count": 12,
+      "from": "2006-09-23",
+      "id": "5767",
+      "path": "issues/5767.json",
+      "sha256": "1c0e0b34fb7b29102344f1fe4762f68141e3c4c0759db0f89b25f93f7fb84443",
+      "to": "2007-08-04"
+    },
+    {
+      "addedMax": "2026-08-05T10:49:02Z",
+      "bytes": 22025,
+      "count": 84,
+      "from": "2007-09-13",
+      "id": "5768",
+      "path": "issues/5768.json",
+      "sha256": "d05e7f5bca79e02303f8ffda6f174e8487916b2646e50b84cfd1cceba6f34e23",
+      "to": "2008-09-27"
+    },
+    {
+      "addedMax": "2026-11-06T11:04:54Z",
+      "bytes": 62114,
+      "count": 238,
+      "from": "2008-09-30",
+      "id": "5769",
+      "path": "issues/5769.json",
+      "sha256": "762fae749e758b4e3ba27cc2dcefc773dd6b897a32be77f87044f6e8d3147377",
+      "to": "2009-09-12"
+    },
+    {
+      "addedMax": "2026-08-14T00:16:00Z",
+      "bytes": 67441,
+      "count": 268,
+      "from": "2009-09-19",
+      "id": "5770",
+      "path": "issues/5770.json",
+      "sha256": "98a97102e4a9f2af57b9a6ae2c251445db9af67f3636ffeed6e2a501a3e953ad",
+      "to": "2010-09-04"
+    },
+    {
+      "addedMax": "2026-09-20T09:04:25Z",
+      "bytes": 79144,
+      "count": 321,
+      "from": "2010-09-09",
+      "id": "5771",
+      "path": "issues/5771.json",
+      "sha256": "f648111d56e799c5085af1b54240d65219c988ab2f506eec28e039db18fd23c2",
+      "to": "2011-09-24"
+    },
+    {
+      "addedMax": "2026-11-27T12:41:49Z",
+      "bytes": 103993,
+      "count": 413,
+      "from": "2011-10-01",
+      "id": "5772",
+      "path": "issues/5772.json",
+      "sha256": "a9065e3a58f1a5c26f8e3a82264ee1ed82f4be3e7ff57f0ee208a352e929b98d",
+      "to": "2012-09-15"
+    },
+    {
+      "addedMax": "2026-07-01T19:50:17Z",
+      "bytes": 95591,
+      "count": 372,
+      "from": "2012-09-17",
+      "id": "5773",
+      "path": "issues/5773.json",
+      "sha256": "a1b976d4b24a6b6f18eb9d8dccea8ecd4dc35b3dd2e00d2715189ef890f183f8",
+      "to": "2013-08-31"
+    },
+    {
+      "addedMax": "2026-10-23T11:48:14Z",
+      "bytes": 106355,
+      "count": 417,
+      "from": "2013-09-05",
+      "id": "5774",
+      "path": "issues/5774.json",
+      "sha256": "917bafef2f7c20a15b4260be6c9fe29d952a0d5c7fd1fbfdc5680a3b705fbdeb",
+      "to": "2014-09-20"
+    },
+    {
+      "addedMax": "2026-12-18T12:57:57Z",
+      "bytes": 145166,
+      "count": 530,
+      "from": "2014-09-25",
+      "id": "5775",
+      "path": "issues/5775.json",
+      "sha256": "fb05fdc17f4fa5b09ae62605aed13661c3bdb71751b5b2962f7cd84ab346ce6f",
+      "to": "2015-09-12"
+    },
+    {
+      "addedMax": "2026-09-06T06:09:13Z",
+      "bytes": 332798,
+      "count": 1161,
+      "from": "2015-09-14",
+      "id": "5776",
+      "path": "issues/5776.json",
+      "sha256": "d0c6aa4f5eb4af27cded569a21a36b6d0ecad981943ca2137e242c148f8759e1",
+      "to": "2016-10-01"
+    },
+    {
+      "addedMax": "2026-12-04T14:59:48Z",
+      "bytes": 347931,
+      "count": 1229,
+      "from": "2016-10-03",
+      "id": "5777",
+      "path": "issues/5777.json",
+      "sha256": "8c285b2dcf3a9337e7132f6c725170058375e28ef2203adce0d11d2f141c4aee",
+      "to": "2017-09-16"
+    },
+    {
+      "addedMax": "2026-12-25T10:45:16Z",
+      "bytes": 287295,
+      "count": 1022,
+      "from": "2017-09-21",
+      "id": "5778",
+      "path": "issues/5778.json",
+      "sha256": "235cf7f345cd80a00fa01de66d275f91cf879a112aecff81da00362b43b83177",
+      "to": "2018-09-08"
+    },
+    {
+      "addedMax": "2026-12-25T10:45:16Z",
+      "bytes": 401636,
+      "count": 1404,
+      "from": "2018-09-10",
+      "id": "5779",
+      "path": "issues/5779.json",
+      "sha256": "f2574fe8af1d3e2590dfe9f19d45acc72e6f9eb6bf9c83fe0e22fe6b6daa8a1a",
+      "to": "2019-09-28"
+    },
+    {
+      "addedMax": "2026-12-07T02:04:34Z",
+      "bytes": 367856,
+      "count": 1325,
+      "from": "2019-09-30",
+      "id": "5780",
+      "path": "issues/5780.json",
+      "sha256": "dee0cd2e44abdb9554f408e083d69b56282fcbf96260a4f2135366fa72697bde",
+      "to": "2020-09-12"
+    },
+    {
+      "addedMax": "2026-12-25T10:45:16Z",
+      "bytes": 549650,
+      "count": 1971,
+      "from": "2020-09-19",
+      "id": "5781",
+      "path": "issues/5781.json",
+      "sha256": "674a6e4da04f004ca665cc53dce8d2696e2ede098d5276e076087805e6277fcb",
+      "to": "2021-09-04"
+    },
+    {
+      "addedMax": "2026-12-25T06:07:36Z",
+      "bytes": 2158130,
+      "count": 7629,
+      "from": "2021-09-07",
+      "id": "5782",
+      "path": "issues/5782.json",
+      "sha256": "fdf9f315f92dc1ad6750e174391cedf07b47292596dec849419336122a35eac0",
+      "to": "2022-09-24"
+    },
+    {
+      "addedMax": "2026-12-24T10:37:08Z",
+      "bytes": 2975217,
+      "count": 10598,
+      "from": "2022-09-26",
+      "id": "5783",
+      "path": "issues/5783.json",
+      "sha256": "ca280287bf04df0de5429e06bdc9af731c1f756c806b55126457e712de2fabc2",
+      "to": "2023-09-09"
+    },
+    {
+      "addedMax": "2026-12-21T23:05:34Z",
+      "bytes": 3145553,
+      "count": 10591,
+      "from": "2023-11-25",
+      "id": "5784-1",
+      "path": "issues/5784-1.json",
+      "sha256": "bb9fb6f98fef401ed3b261094cde7dab3a854ba4e403de4a7f7cfa8af9f6709c",
+      "to": "2024-09-28"
+    },
+    {
+      "addedMax": "2026-12-18T12:57:57Z",
+      "bytes": 1703396,
+      "count": 6639,
+      "from": "2023-09-16",
+      "id": "5784-2",
+      "path": "issues/5784-2.json",
+      "sha256": "4bf74c61324fcb20b3bbe259555b1ccb278dbe0f060cbec14af4121dd3682744",
+      "to": "2023-11-25"
+    },
+    {
+      "addedMax": "2026-12-21T23:05:34Z",
+      "bytes": 3145640,
+      "count": 10391,
+      "from": "2024-12-28",
+      "id": "5785-1",
+      "path": "issues/5785-1.json",
+      "sha256": "237ed7b46cec4e5917a58227e75da53846df7a1a8b82df2d5270ac8ec528458f",
+      "to": "2025-09-20"
+    },
+    {
+      "addedMax": "2026-12-25T10:45:16Z",
+      "bytes": 2431352,
+      "count": 8983,
+      "from": "2024-10-03",
+      "id": "5785-2",
+      "path": "issues/5785-2.json",
+      "sha256": "4691492600c7f06c5c7def16e47c3e50551e435a0eea67d1957770209397d12b",
+      "to": "2024-12-28"
+    },
+    {
+      "addedMax": "2026-09-22T13:24:17Z",
+      "bytes": 3145538,
+      "count": 7937,
+      "from": "2026-07-11",
+      "id": "5786-1",
+      "path": "issues/5786-1.json",
+      "sha256": "d40195626c213ff84245c88b92d89c9f13f030ffaf50043c0f7c9ae0f087b3bf",
+      "to": "2026-09-05"
+    },
+    {
+      "addedMax": "2026-08-11T00:15:28Z",
+      "bytes": 3145598,
+      "count": 8266,
+      "from": "2026-05-22",
+      "id": "5786-2",
+      "path": "issues/5786-2.json",
+      "sha256": "ad5f039ea6aa56193208e1c534ced09682c4d84a845ad38222a73b1a25a4832e",
+      "to": "2026-07-11"
+    },
+    {
+      "addedMax": "2026-08-11T00:14:54Z",
+      "bytes": 3145563,
+      "count": 7942,
+      "from": "2026-03-21",
+      "id": "5786-3",
+      "path": "issues/5786-3.json",
+      "sha256": "e5c3bdea29c919bfc4173a1c50555ce2f1c1257a93ef4fe910a5e351beca4f5c",
+      "to": "2026-05-22"
+    },
+    {
+      "addedMax": "2026-08-11T00:14:32Z",
+      "bytes": 3145652,
+      "count": 7936,
+      "from": "2026-01-24",
+      "id": "5786-4",
+      "path": "issues/5786-4.json",
+      "sha256": "c1d1e106b3e62382476297abc016da7952a83ebe438cbc6e1dbea8af64259586",
+      "to": "2026-03-21"
+    },
+    {
+      "addedMax": "2026-12-24T02:36:05Z",
+      "bytes": 3145527,
+      "count": 11000,
+      "from": "2025-09-23",
+      "id": "5786-5",
+      "path": "issues/5786-5.json",
+      "sha256": "f8075c47655176971eec630628e103e6edbf618237850e427b681ecad4624cb1",
+      "to": "2026-01-24"
+    },
+    {
+      "addedMax": "2026-09-24T16:44:29Z",
+      "bytes": 109486,
+      "count": 437,
+      "id": "5786-6",
+      "path": "issues/5786-6.json",
+      "sha256": "a677006324a658b1efadcc4fbb883f81c78e3632c441847ae748098814bc18f8"
+    },
+    {
+      "addedMax": "2026-12-26T21:48:53Z",
+      "bytes": 3145542,
+      "count": 7467,
+      "from": "2026-11-14",
+      "id": "5787-1",
+      "path": "issues/5787-1.json",
+      "sha256": "69afe6f6274b97550701744f2b0404030827a79a4a2f9cfdcf9aa9a961fd7d65",
+      "to": "2027-09-25"
+    },
+    {
+      "addedMax": "2026-12-24T10:37:08Z",
+      "bytes": 3145472,
+      "count": 7304,
+      "from": "2026-09-26",
+      "id": "5787-2",
+      "path": "issues/5787-2.json",
+      "sha256": "0dc8ecfe5c3d85a8a1c7563cbf43cd8a113c2b37700ce071db9d3f56649283c8",
+      "to": "2026-11-14"
+    },
+    {
+      "addedMax": "2026-12-26T21:00:00Z",
+      "bytes": 1848548,
+      "count": 5549,
+      "from": "2026-09-12",
+      "id": "5787-3",
+      "path": "issues/5787-3.json",
+      "sha256": "4b94725712ad7e51b5be3a3f172cb294fc2f4b7cae291684035dfc8897867413",
+      "to": "2026-09-26"
+    },
+    {
+      "addedMax": "2025-12-24T08:21:10Z",
+      "bytes": 658,
+      "count": 2,
+      "from": "2027-12-18",
+      "id": "5788",
+      "path": "issues/5788.json",
+      "sha256": "d63fd6e716d47659ee127e6aacee6f5c43c2956438df05091a8208352c051d76",
+      "to": "2028-01-08"
+    },
+    {
+      "addedMax": "2026-07-16T09:26:12Z",
+      "bytes": 1862760,
+      "count": 7739,
+      "id": "timeless",
+      "path": "issues/timeless.json",
+      "sha256": "3cd3549e3d6d65d577b265bbbe83cc5aec760e8784d6edae8b096f86a05797ec"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2026-12-26T22:00:00Z",
+      "id": "ladaat",
+      "issueCount": 28242,
+      "lastOkAt": "2026-12-26T22:00:00Z",
+      "mode": "catalog",
+      "name": "לדעת",
+      "status": "ok",
+      "url": "https://ladaat.co/gilyonot/",
+      "urlBase": "https://ladaat.co/gilyonot/uploads/",
+      "urlTemplates": {
+        "page": "https://ladaat.co/gilyonot/view/{ext}"
+      }
+    },
+    {
+      "checkedAt": "2026-12-26T22:00:00Z",
+      "id": "tashma",
+      "issueCount": 100244,
+      "lastOkAt": "2026-12-26T22:00:00Z",
+      "mode": "catalog",
+      "name": "תא שמע",
+      "status": "ok",
+      "url": "https://tashma.co.il/gilyonot",
+      "urlBase": "https://tashma.co.il/gilyonot/",
+      "urlTemplates": {
+        "page": "{ext}",
+        "thumb": "thumb/{ext}.png",
+        "url": "file/{ext}"
+      }
+    },
+    {
+      "checkedAt": "2026-12-26T22:00:00Z",
+      "id": "gilyoines",
+      "issueCount": 15192,
+      "lastOkAt": "2026-11-09T11:45:52Z",
+      "mode": "catalog",
+      "name": "גיליוינעס",
+      "note": "האתר אינו זמין כרגע; מוצגים נתונים מהסנכרון האחרון",
+      "status": "down",
+      "url": "https://gilyoines.com/",
+      "urlBase": "https://gilyoines.com/storage/",
+      "urlTemplates": {
+        "page": "https://gilyoines.com/"
+      }
+    },
+    {
+      "checkedAt": "2026-12-26T22:00:00Z",
+      "id": "alonolam",
+      "issueCount": 6857,
+      "lastOkAt": "2026-12-26T17:43:38Z",
+      "mode": "catalog",
+      "name": "עלון עולם",
+      "note": "לא התקבלו פריטים מהאתר בריצה זו",
+      "status": "degraded",
+      "url": "https://alonolam.com/",
+      "urlBase": "https://alonolam.com/wp-content/uploads/",
+      "urlTemplates": {
+        "page": "https://alonolam.com/גלריה/"
+      }
+    }
+  ]
+}
